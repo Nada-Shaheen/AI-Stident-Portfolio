@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+*{
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+.fbtn{
+    transition: all 0.2s linear;
+}
+
+.fbtn:hover{
+    background-color: #337fcc;
+    color: #0d0f11;
+}
+
+.sbtn{
+    transition: all 0.2s linear;
+}
+.sbtn:hover{
+    box-shadow: 0 0 15px 3px rgba(250,199,46,0.7);
+}
+.yicon{
+    transition: all 0.1s linear;
+}
+.yicon:hover{
+    color: #fac72e;
+}
+.bicon{
+    transition: all 0.1s linear;
+}
+.bicon:hover{
+    color: #337fcc;
+}
+.padge{
+    transition: all 0.1s linear;
+}
+.padge:hover{
+    background-color: #fac72e;
+    color: #0d0f11;
+}
+.bpadge{
+    transition: all 0.1s linear;
+}
+.bpadge:hover{
+    background-color: #337fcc;
+}
+.cerhovr{
+    transition: all 0.1s linear;
+}
+.cerhovr:hover{
+    color: #fac72e;
+}
+.imgscale{
+    transition: all 0.1s linear;
+}
+.imgscale:hover{
+    transform: scale(1.1);
+}
+.link{
+    transition: all 0.1s linear;
+}
+.link:hover{
+    color: #fac72e  ;
+}
